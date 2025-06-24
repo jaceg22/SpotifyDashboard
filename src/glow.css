@@ -1,0 +1,8 @@
+.glow-title {
+  text-shadow: 0 0 0.5px #ffffff88, 0 0 12px #ffffffaa, 0 0 20px #ffffff;
+}
+
+.logo-glow {
+  height: 32px;
+  filter: drop-shadow(0 0 1px green);
+}
